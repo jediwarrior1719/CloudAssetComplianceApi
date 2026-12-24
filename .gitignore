@@ -1,0 +1,15 @@
+# Build results & temporary folders
+bin/
+obj/
+out/
+
+# User-specific & local IDE files
+.vs/
+.vscode/
+*.user
+*.suo
+.DS_Store
+
+# Local environment & secret overrides
+appsettings.Development.json
+.env
