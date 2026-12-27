@@ -21,7 +21,8 @@ A lightweight, thread-safe RESTful Web API built with **C# and ASP.NET Core (.NE
 | `GET` | `/api/assets` | Lists all tracked cloud assets. Supports optional `?onlyNonCompliant=true` query filter. |
 | `GET` | `/api/assets/{id}` | Retrieves a single asset by numeric ID (returns `404` if not found). |
 | `POST` | `/api/assets` | Registers a new cloud asset with input validation (returns `201 Created`). |
-| `PATCH` | `/api/assets/{id}/remediate` | Marks a non-compliant asset as patched/compliant and updates `LastPatchedUtc`. |
+| `PATCH` | `/api/assets/{id}/compliance` | Updates an asset's compliance status (`?isCmmcCompliant=true` or `false`) and refreshes `LastPatchedUtc` upon remediation. |
+
 
 ## Tech Stack
 * **Language & Framework:** C#, ASP.NET Core Minimal APIs (.NET)
