@@ -1,6 +1,7 @@
 # CloudAssetComplianceApi
 
 A lightweight, thread-safe RESTful Web API built with **C# and ASP.NET Core (.NET)** to track cloud server inventory, monitor service health, and audit compliance status across regulated environments (such as Azure Government and GCC High).
+NOTE: Hosted on Azure App Service Free F1 tier- please allow 15-20 seconds for initial cold start wake-up. 
 
 ## Architecture & Engineering Highlights
 
